@@ -1,0 +1,1 @@
+Daily-updated wallpaper image.
